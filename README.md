@@ -1,2 +1,2 @@
 # NRGIS_Public
-Public datasets for GIS and renewable energy consulting
+Public data for GIS and renewable energy consulting services provided by Natalie Rodriguez. 
